@@ -1,0 +1,15 @@
+## First things first
+
+First in my code  I. created a function called void play_seq(int j). This function is void because it isn't supposed to return anything. In the function I used Arduino's random number generator (rand) to generate a random number between 1 and 5. Then I also assigned a different number to each LED using an if statement, LED 1 had the number 1, LED 2 had the number 2 and so on. if the random number generator generated a 4, The forth LED would come on. this function play_seq had perimeters of int j this would implement the amount of random lights that will turn on in the sequence. This is Also related to the level a person in on in the game.
+
+<img width="502" alt="screen shot 2018-04-29 at 7 45 03 pm" src="https://user-images.githubusercontent.com/15113992/39412163-e3af0a42-4be5-11e8-9151-61091103361e.png">
+
+## Next step
+
+After that, I created another function called int guess_seq(). The basic functionalities of this function was to take the users input and also play a tone base on the button pressed. In this function I also assigned all the LEDS to a number. these numbers we exactly the same as in the first function (LED 1 With BUTTON 1 had the number 1 assigned to it) If button 1 was pressed LED 1 would be turned on and a tone would also play. After the button is pressed the number corresponding to it would be return from the guess_seq.
+
+<img width="499" alt="screen shot 2018-04-29 at 7 57 39 pm" src="https://user-images.githubusercontent.com/15113992/39412271-d9985052-4be7-11e8-8081-32cb04441a3c.png">
+
+## Finally...
+
+In the void loop function I put everything together. First I wrote a for loop for the levels form 4 to 20. So the maximum number of random flashes in a sequence is 20. After that I called my play_seq function that took the parameters of the for loop. Then I made while loop with nothing written inside to s
