@@ -16,4 +16,9 @@ In the void loop function I put everything together. First I wrote a for loop fo
 
 <img width="503" alt="screen shot 2018-04-29 at 8 18 31 pm" src="https://user-images.githubusercontent.com/15113992/39412468-bc61b264-4bea-11e8-979f-e7b8e3ecd9e2.png">
 
-Since the Arduino processing  speed is so fast, I needed to make another function to slow things down. The function void check() stalls the program until the led is turned off. if this function was not inplemented the user would fail every-time. for the one second the user presses the button the function would have ran for like 4  times. t
+Since the Arduino processing  speed is so fast, I needed to make another function to slow things down. The function void check() stalls the program until the led is turned off. if this function was not inplemented the user would fail every-time. for the one second the user presses the button the function would have ran for like 4  times. If the player fails the void lose function is implemented which flashes all the lights and plays a long tone. if the player guesses the sequence right, the Void win function is implemented which  blinks all the lights and they go the the next level where they get and extra led blink added to the sequence each time. After every 2 levels the time between each led blink increases making it more challenging as the player progresses. 
+
+
+Here is a rough schematic diagram of the circuit
+
+<img width="868" alt="screen shot 2018-05-02 at 2 17 12 pm" src="https://user-images.githubusercontent.com/15113992/39541793-bc974056-4e14-11e8-885b-62d575f17812.png">
