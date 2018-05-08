@@ -1,5 +1,6 @@
 ## Welcome to the Simon-says wiki!
 
+This is a memory game that can be played on the Arduino. the Purpose of the game is to try to memorize each sequence that is played and guess it. Try and see how far you'll get. 
 If you want to do this project on your own there are a few things you need.(Must know how to use basic Arduino pins and functions)
 
 1. A Arduino kit. 
