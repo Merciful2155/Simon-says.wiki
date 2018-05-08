@@ -1,4 +1,4 @@
-After you have gotten one button to work you can go ahead and set up the other LEDS and Buttons in the same manner .Our circuit should look something like this.
+After you have gotten one button to work you can go ahead and set up the other LEDS and Buttons in the same manner .Our circuit should look something like this. (maybe a little less messy)
 
 <img width="812" alt="screen shot 2018-04-27 at 2 23 44 pm" src="https://user-images.githubusercontent.com/15113992/39378553-b6be4c52-4a26-11e8-979d-6716edd73231.png">
 
